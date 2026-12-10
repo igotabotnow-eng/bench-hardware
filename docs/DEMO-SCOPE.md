@@ -32,10 +32,10 @@ No payments, binding purchase flow, live vendor integrations, equipment booking,
 - Set site title, description, and icon before submitting, because submission freezes the preview.
 - Submit the live URL, public repository, and connected Supabase project before the deadline. Continue improving the deployed app afterward within the build window.
 
-## Proposed implementation defaults, awaiting final scope confirmation
+## Confirmed implementation
 
 Use Supabase Database, Auth, and private Storage for records, identity/access boundaries, and design files. Prioritize a working persisted chat; Realtime is optional after the complete journey works. Keep the interface to a Creator submission/project view, a gated Maker marketplace, and a shared matched workspace. Provide clearly labeled sample project/vendor data and preapproved demo Maker accounts for demonstration.
 
 Allow one person to participate as both Creator and Maker, while preventing a person from proposing on their own Project. Scope Maker approval and confidentiality gates to Maker access.
 
-The complete scope remains awaiting the Creator's final confirmation before implementation begins.
+The Creator confirmed this scope and authorized implementation. The working demo uses Database, Auth, and private Storage; chat persists to the database and refreshes every five seconds.
