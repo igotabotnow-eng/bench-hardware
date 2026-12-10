@@ -1,0 +1,3 @@
+# Gate design access at marketplace admission
+
+Creators need Makers to inspect design packages before proposing fabrication work. For this demo, Makers are manually approved and must acknowledge confidentiality terms before accessing the marketplace; Creators also acknowledge terms on submission. Admitted Makers can inspect submitted packages without separate permission for each Project. This keeps quoting practical within the event time limit, at the cost of disclosing designs to the approved Maker pool rather than only a selected Maker. Acknowledgments are recorded with the actor, text version, and time; the demo does not establish legal enforceability or verify ownership.
